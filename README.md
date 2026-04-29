@@ -55,7 +55,7 @@ images/
 2. Navigate into the folder
 
     ```bash
-    cd project-name
+    cd fcc-js-storytelling-app
     ```
 
 3. Open ```index.html``` in your browser.
